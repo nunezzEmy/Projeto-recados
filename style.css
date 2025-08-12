@@ -1,0 +1,144 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', Verdana, Geneva, Tahoma, sans-serif;
+    background-image: url('roaw.gif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #d9d1b8;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #7a4a13;
+    padding-bottom: 10px;
+}
+
+h1 {
+    font-size: 2.8rem;
+    color: #e4b838;
+    font-weight: 900;
+    font-family: 'Georgia', serif;
+    text-shadow: 2px 2px 5px #000;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+button {
+    background-color: #7a4a13;
+    color: #f3e2a9;
+    border: 2px solid #e4b838;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(234, 184, 56, 0.6);
+    text-transform: uppercase;
+}
+
+button:hover {
+    background-color: #e4b838;
+    color: #4b3a00;
+    box-shadow: 0 0 20px rgba(234, 184, 56, 0.9);
+}
+
+main {
+    width: 100%;
+    max-width: 900px;
+}
+
+#mural-lista {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+    padding: 30px 15px;
+    max-width: 900px;
+}
+
+.mural-card {
+    background-image: url('trex.jpg');
+    background-size: cover;
+    background-position: center;
+    border: 3px solid #7a4a13;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.5);
+    color: #f3e2a9;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+    transition: 0.25s;
+}
+
+.mural-card:hover {
+    transform: scale(1.05);
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.3), 6px 6px 18px rgba(231, 186, 59, 0.8);
+}
+
+.autor {
+    font-weight: 900;
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.mensagem {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.data {
+    font-size: 0.9rem;
+    text-align: right;
+}
+
+/* Formulário */
+#form-adicionar {
+    background: linear-gradient(135deg, #4a3a0d, #725c1f);
+    padding: 20px 25px;
+    border-radius: 14px;
+    box-shadow: 0 0 20px rgba(231, 186, 59, 0.7);
+}
+
+#form-adicionar input,
+#form-adicionar textarea {
+    border: none;
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 1.1rem;
+    background: rgba(58, 45, 5, 0.8);
+    color: #fff9db;
+    flex-grow: 1;
+}
+
+#form-adicionar input::placeholder,
+#form-adicionar textarea::placeholder {
+    color: #f3e2a9cc;
+    font-style: italic;
+}
+
+#form-adicionar button {
+    background-color: #e4b838;
+    color: #4b3a00;
+    font-weight: 900;
+    border-radius: 12px;
+}

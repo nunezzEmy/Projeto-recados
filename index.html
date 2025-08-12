@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mural de Recados</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<script>
+if (localStorage.getItem("logado") !== "true") {
+    window.location.href = "login.html";
+}
+</script>
+
+<header>
+    <h1>Mural de Recados</h1>
+    <div>
+        <button id="ordenar-btn">Ordenar por Autor</button>
+        <button onclick="logout()">Sair</button>
+    </div>
+</header>
+
+<section id="form-adicionar" style="margin-bottom: 30px; max-width: 900px; width: 100%;">
+    <form id="novo-recado-form" style="display: flex; flex-wrap: wrap; gap: 10px;">
+        <input type="text" id="autor-input" placeholder="Seu nome" required />
+        <textarea id="mensagem-input" placeholder="Escreva seu recado" required></textarea>
+        <button type="submit">Adicionar Recado</button>
+    </form>
+</section>
+
+<main>
+    <ul id="mural-lista"></ul>
+</main>
+
+<script src="script.js"></script>
+<script>
+function logout() {
+    localStorage.removeItem("logado");
+    window.location.href = "login.html";
+}
+</script>
+</body>
+</html>
